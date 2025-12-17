@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Gunung Everest</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        body {
+            background-color: #e5e5e5;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 24px;
+        }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Gunung Everest</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Artikel</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Tentang</a></li>
+          </ul>
+
+          <form class="d-flex">
+            <button class="btn btn-outline-light" type="button"
+              onclick="window.location.href='https://www.google.com'">
+              Pergi ke Google
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <div id="everestCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- FOTO 1 (Unsplash — EVEREST) -->
+        <div class="carousel-item active">
+          <img src="everest.jpg"
+          class="d-block w-100" height="450">
+        </div>
+
+        <!-- FOTO 2 -->
+        <div class="carousel-item">
+          <img src="gunung.jpg"
+          class="d-block w-100" height="450">
+        </div>
+
+        <!-- FOTO 3 -->
+        <div class="carousel-item">
+          <img src="bumi.jpg"
+               class="d-block w-100" height="450">
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#everestCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#everestCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container mt-4">
+      <div class="row">
+
+        <!-- ARTIKEL BARU -->
+        <div class="col-md-8 mb-4">
+          <div class="card p-3">
+            <div class="section-title">Artikel Baru</div>
+
+            <div class="mt-3">
+              <h5>Sejarah Pendakian Gunung Everest</h5>
+              <p>Puncak Everest pertama kali ditaklukkan pada 1953 oleh Sir Edmund Hillary dan Tenzing Norgay.</p>
+            </div>
+
+            <hr>
+
+            <div>
+              <h5>Bahaya Pendakian Everest</h5>
+              <p>Zona kematian, badai salju, dan suhu -40°C adalah ancaman paling mematikan.</p>
+            </div>
+
+            <hr>
+
+            <div>
+              <h5>Rute Pendakian Populer</h5>
+              <p>Two route: South Col dari Nepal, dan North Ridge dari Tibet.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TERPOPULER -->
+        <div class="col-md-4">
+          <div class="card p-3">
+            <div class="section-title">Terpopuler</div>
+
+            <div class="mt-3">
+              <h6>1. Fakta Unik Everest</h6>
+              <p>Everest bertambah tinggi 4 mm per tahun akibat pergerakan tektonik.</p>
+              </div>
+
+            <div>
+              <h6>2. Kisah Pendaki Legendaris</h6>
+              <p>Cerita para pendaki yang menjadi inspirasi dunia.</p>
+            </div>
+
+            <div>
+              <h6>3. Persiapan Mendaki Everest</h6>
+              <p>Peralatan wajib untuk melawan cuaca ekstrem di Himalaya.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </body>
+</html>
